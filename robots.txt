@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jaikumar1020.github.io/vatticalc/sitemap.xml
